@@ -1,0 +1,754 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram name="Страница-1" id="NbCxYYB-ToxQBG2LBQlq">
+    <mxGraphModel dx="2289" dy="1460" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-3" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140.33333333333337" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-5" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Руководитель отдела создает заявку на вакансию&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-7" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-14" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.5759" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-9" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-15" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5917" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 10px;&quot;&gt;HR: заявка соответствует требованиям&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="220" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-17" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="apfJdbhRQAnOBppQ9lxM-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Уведомление о необходимости доработки&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-20" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360.36363636363626" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Вакансия публикуется на сайте компании&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-21" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360.36363636363626" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Кандидаты подают заявки&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="300" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-23" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-24" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.3842" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-25" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-26" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.6597" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-22" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 10px;&quot;&gt;HR: Подходит кандидат?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="320" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Неподходящие анкеты отклоняются&lt;/font&gt;&lt;br&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-30" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460.36363636363626" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 13px;&quot;&gt;Приглашение на собеседование&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-33" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-34">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="1000.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-35" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.5852" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-36" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="apfJdbhRQAnOBppQ9lxM-39">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="1000.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-37" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5597" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-32" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;HR-менеджер проводит первичное интервью&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="90" x="415" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Сообщение об отказе&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="990.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-42" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1120.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-43" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5594" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-39" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Руководитель отдела проводит техническое собеседование.&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="110" x="540" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-40" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.995;entryY=0.84;entryDx=0;entryDy=0;entryPerimeter=0;" target="apfJdbhRQAnOBppQ9lxM-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-41" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.0816" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-45" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Оффер&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="640" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-48" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-49">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1300.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Кандидат подтверждает оффер&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="41" width="120" x="640" y="1209" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-50" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-51">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1400.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 9px;&quot;&gt;Система добавляет нового сотрудника в базу данных компании&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="640.0012903225805" y="1290.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-52" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-53">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1490.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;HR-отдел уведомляет IT-отдел о необходимости настройки рабочего места&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="640.0012903225805" y="1390.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-53" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="680" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-54" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="690" y="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-55" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140.33333333333337" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-56" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-57" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-63">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Руководитель отдела создает заявку на вакансию&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-59" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-60" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-59" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.5759" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-61" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-62" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5917" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-63" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 10px;&quot;&gt;HR: заявка соответствует требованиям&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="220" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-64" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="apfJdbhRQAnOBppQ9lxM-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Уведомление о необходимости доработки&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-66" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360.36363636363626" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Вакансия публикуется на сайте компании&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-68" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360.36363636363626" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Кандидаты подают заявки&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="300" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-70" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-71" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-70" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.3842" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-72" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-73" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.6597" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-74" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 10px;&quot;&gt;HR: Подходит кандидат?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="320" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Неподходящие анкеты отклоняются&lt;/font&gt;&lt;br&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-76" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460.36363636363626" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 13px;&quot;&gt;Приглашение на собеседование&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-78" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-83">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="1000.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-79" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-78" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.5852" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-80" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="apfJdbhRQAnOBppQ9lxM-86">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="1000.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-81" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-80" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5597" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-82" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;HR-менеджер проводит первичное интервью&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="90" x="415" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Сообщение об отказе&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="990.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-84" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1120.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-85" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-84" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5594" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-86" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Руководитель отдела проводит техническое собеседование.&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="110" x="540" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-87" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.995;entryY=0.84;entryDx=0;entryDy=0;entryPerimeter=0;" target="apfJdbhRQAnOBppQ9lxM-83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-88" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-87" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.0816" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-89" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-90" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Оффер&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="640" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-91" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-94">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1300.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-92" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Кандидат подтверждает оффер&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="41" width="120" x="640" y="1209" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-93" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-96">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1400.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-94" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 9px;&quot;&gt;Система добавляет нового сотрудника в базу данных компании&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="640.0012903225805" y="1290.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-95" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-97">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1490.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-96" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;HR-отдел уведомляет IT-отдел о необходимости настройки рабочего места&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="640.0012903225805" y="1390.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-97" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="680" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-98" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="690" y="1510" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="oCN6Z4_oKUL53n_bGzxa" name="Страница-2">
+    <mxGraphModel dx="1030" dy="657" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Страница-1" id="wRAx29RPYmQC3F1C6g47">
+    <mxGraphModel dx="1030" dy="657" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-3" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140.33333333333337" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-5" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Руководитель отдела создает заявку на вакансию&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-7" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-14" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.5759" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-9" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-15" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5917" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 10px;&quot;&gt;HR: заявка соответствует требованиям&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="220" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-17" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="apfJdbhRQAnOBppQ9lxM-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Уведомление о необходимости доработки&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-20" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360.36363636363626" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Вакансия публикуется на сайте компании&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-21" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360.36363636363626" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Кандидаты подают заявки&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="300" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-23" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-24" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.3842" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-25" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-26" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.6597" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-22" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 10px;&quot;&gt;HR: Подходит кандидат?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="320" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Неподходящие анкеты отклоняются&lt;/font&gt;&lt;br&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-30" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460.36363636363626" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 13px;&quot;&gt;Приглашение на собеседование&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-33" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-34">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="1000.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-35" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.5852" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-36" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="apfJdbhRQAnOBppQ9lxM-39">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="1000.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-37" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5597" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-32" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;HR-менеджер проводит первичное интервью&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="90" x="415" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Сообщение об отказе&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="990.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-42" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1120.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-43" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5594" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-39" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Руководитель отдела проводит техническое собеседование.&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="110" x="540" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-40" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.995;entryY=0.84;entryDx=0;entryDy=0;entryPerimeter=0;" target="apfJdbhRQAnOBppQ9lxM-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-41" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.0816" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-45" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Оффер&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="640" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-48" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-49">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1300.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Кандидат подтверждает оффер&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="41" width="120" x="640" y="1209" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-50" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-51">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1400.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 9px;&quot;&gt;Система добавляет нового сотрудника в базу данных компании&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="640.0012903225805" y="1290.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-52" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-53">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1490.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;HR-отдел уведомляет IT-отдел о необходимости настройки рабочего места&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="640.0012903225805" y="1390.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-53" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="680" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-54" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="690" y="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-55" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140.33333333333337" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-56" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-57" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-63">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Руководитель отдела создает заявку на вакансию&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-59" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-60" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-59" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.5759" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-61" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-62" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5917" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-63" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 10px;&quot;&gt;HR: заявка соответствует требованиям&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="220" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-64" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="apfJdbhRQAnOBppQ9lxM-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Уведомление о необходимости доработки&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-66" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360.36363636363626" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Вакансия публикуется на сайте компании&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-68" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360.36363636363626" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Кандидаты подают заявки&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="300" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-70" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-71" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-70" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.3842" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-72" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-73" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.6597" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-74" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 10px;&quot;&gt;HR: Подходит кандидат?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="320" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Неподходящие анкеты отклоняются&lt;/font&gt;&lt;br&gt;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-76" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460.36363636363626" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 13px;&quot;&gt;Приглашение на собеседование&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-78" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-83">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="1000.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-79" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-78" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.5852" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-80" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="apfJdbhRQAnOBppQ9lxM-86">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="1000.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-81" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-80" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5597" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-82" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;HR-менеджер проводит первичное интервью&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="90" x="415" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Сообщение об отказе&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="990.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-84" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1120.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-85" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-84" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5594" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-86" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Руководитель отдела проводит техническое собеседование.&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="110" x="540" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-87" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.995;entryY=0.84;entryDx=0;entryDy=0;entryPerimeter=0;" target="apfJdbhRQAnOBppQ9lxM-83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-88" connectable="0" parent="apfJdbhRQAnOBppQ9lxM-87" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.0816" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-89" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-90" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Оффер&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="640" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-91" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-94">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1300.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-92" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Кандидат подтверждает оффер&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="41" width="120" x="640" y="1209" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-93" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-96">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1400.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-94" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 9px;&quot;&gt;Система добавляет нового сотрудника в базу данных компании&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="640.0012903225805" y="1290.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-95" edge="1" parent="1" source="apfJdbhRQAnOBppQ9lxM-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="apfJdbhRQAnOBppQ9lxM-97">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700.1612903225805" y="1490.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-96" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;; text-align: start;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;HR-отдел уведомляет IT-отдел о необходимости настройки рабочего места&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="640.0012903225805" y="1390.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-97" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="680" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="apfJdbhRQAnOBppQ9lxM-98" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="690" y="1510" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Страница-2" id="i2-i3li9SMz_mUHaN74V">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
